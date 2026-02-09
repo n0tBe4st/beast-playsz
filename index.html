@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beast Playsz | Official Site</title>
+    <style>
+        :root {
+            --primary: #8a2be2; /* Neon Purple */
+            --secondary: #00f2ff; /* Cyan */
+            --bg-dark: #0f0f12;
+            --text-light: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            background: rgba(0, 0, 0, 0.8);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid var(--primary);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: var(--secondary);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 60vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1542751371-adc38448a05e?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 10px;
+            text-shadow: 0 0 10px var(--primary);
+        }
+
+        .btn {
+            background: var(--primary);
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: transform 0.3s;
+        }
+
+        .btn:hover {
+            transform: scale(1.1);
+            background: var(--secondary);
+            color: black;
+        }
+
+        /* Games Grid */
+        .container {
+            padding: 50px 10%;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #1a1a1d;
+            border: 1px solid #333;
+            border-radius: 10px;
+            overflow: hidden;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            border-color: var(--secondary);
+            box-shadow: 0 0 15px var(--secondary);
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 15px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #000;
+            border-top: 1px solid #333;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Beast Playsz</div>
+        <div>
+            <a href="#" style="color: white; text-decoration: none; margin-left: 20px;">Home</a>
+            <a href="#games" style="color: white; text-decoration: none; margin-left: 20px;">Games</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1>UNLEASH THE BEAST</h1>
+        <p>Pro Gaming | Walkthroughs | Epic Moments</p>
+        <a href="#games" class="btn">WATCH NOW</a>
+    </header>
+
+    <div class="container" id="games">
+        <h2 style="color: var(--secondary); border-left: 5px solid var(--primary); padding-left: 15px;">Latest Gameplays</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1552824236-ad6844635ff2?auto=format&fit=crop&w=500&q=60" alt="Action Game">
+                <div class="card-content">
+                    <h3>Epic Battle Royale</h3>
+                    <p>Dominating the lobby with 20 kills!</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=500&q=60" alt="Strategy Game">
+                <div class="card-content">
+                    <h3>Strategy Masterclass</h3>
+                    <p>How to win without losing a single unit.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?auto=format&fit=crop&w=500&q=60" alt="Racing Game">
+                <div class="card-content">
+                    <h3>High Speed Chase</h3>
+                    <p>The fastest laps in simulation history.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Beast Playsz. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
